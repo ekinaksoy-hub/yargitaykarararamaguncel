@@ -14,7 +14,17 @@ Sitenin eski arayüzü kaldırıldığı için eski API'yi kullanan araçlar ça
 
 Kesin ifade aramak için çift tırnak kullanın: `"haksız fesih"`. Arama metni en az 3 karakter olmalıdır. Tarihler `GG.AA.YYYY` biçimindedir.
 
-## Kurulum (kendi bilgisayarınızda)
+## Kolay kurulum (Windows, önerilen)
+
+1. Bu sayfada yeşil **Code** düğmesi, sonra **Download ZIP**.
+2. İndirilen zip'e sağ tıklayıp **Tümünü ayıkla** deyin.
+3. Çıkan klasörde **`kur.bat`** dosyasına çift tıklayın. Python yoksa kendisi kurar. "KURULUM TAMAM" yazısını görene kadar bekleyin.
+4. Claude Desktop'u tamamen kapatıp yeniden açın (sağ alttaki simgeden de çıkış yapın).
+5. Yeni bir sohbette şunu yazın: `Yargıtay'da "haksız fesih" kararlarını ara`
+
+Windows "bilinmeyen yayıncı" uyarısı verirse **Daha fazla bilgi → Yine de çalıştır** deyin.
+
+## Elle kurulum
 
 Python 3.10 veya üzeri gerekir.
 
